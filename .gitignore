@@ -5,4 +5,5 @@ node_modules/
 amplify.local.json
 *.tsbuildinfo
 .env*
+!.env.example
 examples-output/
